@@ -1,0 +1,22 @@
+[
+  "CreditScore",
+  "Age",
+  "Tenure",
+  "Balance",
+  "NumOfProducts",
+  "HasCrCard",
+  "IsActiveMember",
+  "EstimatedSalary",
+  "Balance_to_Salary_Ratio",
+  "Products_per_Tenure_Year",
+  "Age_Group",
+  "Tenure_Group",
+  "Zero_Balance_Flag",
+  "Engagement_Score",
+  "High_Risk_Product_Flag",
+  "Geography_Ghana",
+  "Geography_Nigeria",
+  "Geography_Senegal",
+  "Gender_Female",
+  "Gender_Male"
+]
